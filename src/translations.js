@@ -2,6 +2,7 @@ import { electricalShop } from './services.js';
 
 export const translations = {
   en: {
+    photoCredits: "Photo credits",
     callBeforeBooking: 'Call before you book a service.',
     bookingTerms: 'By entering your name and paying, you agree that the booking charge is non-refundable.',
     directoryTagline: 'Quality work. For everyone.', footerCall: 'Call', footerBook: 'Book', footerDone: 'Get it done',
@@ -44,6 +45,7 @@ export const translations = {
     bookingKicker: 'BOOK AFTER YOUR CALL', closeBooking: 'Close booking', bookingTitle: "Let's get you booked.", bookingIntro: 'Agreed to go ahead with', bookingIntroEnd: '? Enter your name to pay the booking charge.', yourName: 'Your name', namePlaceholder: 'Enter your name', nameHint: 'Payment links include your name and service in the note.', customNameHint: 'Your name and service will be included when you pay using the UPI button.', customQrHint: 'The QR image may not include your name or booking charge. Check the recipient and amount in your UPI app.', bookingCharge: 'Booking charge', notAvailable: 'Not available yet', paymentUnavailable: "Payment details for this service aren't available yet. Please contact our team.", paymentError: 'Payment options could not be prepared. Please contact our team.', paymentPrompt: 'Enter your name above to see payment options.', qrAlt: 'Scan this QR code to pay the booking charge', scanQr: 'Scan with your UPI app', payOnPhone: 'or pay directly on your phone', upiId: 'UPI ID', copy: 'Copy', copied: 'UPI ID copied.', copyFailed: 'Could not copy. Please select the UPI ID to copy it.', payUpi: 'Pay with UPI', chooseUpiApp: 'Choose UPI app', otherUpiApp: 'Another UPI app', otherUpiHelp: 'Copy the UPI ID below to pay with another app. Enter the booking charge and add your name and service to the payment note.', payPhonePe: 'Pay with PhonePe', payGooglePay: 'Pay with Google Pay', iosPayHint: "If your app doesn't open, choose another UPI app.", afterPaymentTitle: 'After paying, please call us back.', afterPayment: "We'll check your payment and confirm your booking before arranging a visit."
   },
   hi: {
+    photoCredits: "फ़ोटो श्रेय",
     callBeforeBooking: 'सेवा बुक करने से पहले कॉल करें।',
     bookingTerms: 'नाम दर्ज करके और भुगतान करके आप सहमत हैं कि बुकिंग शुल्क वापस नहीं होगा।',
     directoryTagline: 'बेहतरीन काम। हर किसी के लिए।', footerCall: 'कॉल करें', footerBook: 'बुक करें', footerDone: 'काम पूरा',
@@ -86,6 +88,7 @@ export const translations = {
     bookingKicker: 'कॉल के बाद बुक करें', closeBooking: 'बुकिंग बंद करें', bookingTitle: 'अपनी बुकिंग करें।', bookingIntro: 'क्या आप', bookingIntroEnd: ' के लिए आगे बढ़ने पर सहमत हैं? बुकिंग शुल्क देने के लिए अपना नाम दर्ज करें।', yourName: 'आपका नाम', namePlaceholder: 'अपना नाम दर्ज करें', nameHint: 'भुगतान लिंक के नोट में आपका नाम और सेवा शामिल होंगे।', customNameHint: 'UPI बटन से भुगतान करने पर आपका नाम और सेवा शामिल होंगे।', customQrHint: 'QR इमेज में आपका नाम या बुकिंग शुल्क शामिल न हो। अपने UPI ऐप में प्राप्तकर्ता और राशि जांचें।', bookingCharge: 'बुकिंग शुल्क', notAvailable: 'अभी उपलब्ध नहीं', paymentUnavailable: 'इस सेवा के लिए भुगतान विवरण अभी उपलब्ध नहीं है। कृपया हमारी टीम से संपर्क करें।', paymentError: 'भुगतान विकल्प तैयार नहीं हो सके। कृपया हमारी टीम से संपर्क करें।', paymentPrompt: 'भुगतान विकल्प देखने के लिए ऊपर अपना नाम दर्ज करें।', qrAlt: 'बुकिंग शुल्क चुकाने के लिए यह QR कोड स्कैन करें', scanQr: 'अपने UPI ऐप से स्कैन करें', payOnPhone: 'या सीधे अपने फ़ोन से भुगतान करें', upiId: 'UPI आईडी', copy: 'कॉपी करें', copied: 'UPI आईडी कॉपी हो गई।', copyFailed: 'कॉपी नहीं हो सका। कृपया UPI आईडी चुनकर कॉपी करें।', payUpi: 'UPI से भुगतान करें', chooseUpiApp: 'UPI ऐप चुनें', otherUpiApp: 'दूसरा UPI ऐप', otherUpiHelp: 'किसी दूसरे ऐप से भुगतान के लिए नीचे दी गई UPI आईडी कॉपी करें। बुकिंग शुल्क और भुगतान नोट में अपना नाम और सेवा दर्ज करें।', payPhonePe: 'PhonePe से भुगतान करें', payGooglePay: 'Google Pay से भुगतान करें', iosPayHint: 'अगर आपका ऐप नहीं खुलता है, तो दूसरा UPI ऐप चुनें।', afterPaymentTitle: 'भुगतान के बाद हमें वापस कॉल करें।', afterPayment: 'हम भुगतान जांचेंगे और विज़िट तय करने से पहले आपकी बुकिंग की पुष्टि करेंगे।'
   },
   kn: {
+    photoCredits: "ಫೋಟೋ ಕೃಪೆ",
     callBeforeBooking: 'ಸೇವೆ ಬುಕ್ ಮಾಡುವ ಮೊದಲು ಕರೆ ಮಾಡಿ.',
     bookingTerms: 'ಹೆಸರು ನಮೂದಿಸಿ ಪಾವತಿಸುವ ಮೂಲಕ ಬುಕಿಂಗ್ ಶುಲ್ಕ ಮರುಪಾವತಿಸಲಾಗುವುದಿಲ್ಲ ಎಂದು ಒಪ್ಪುತ್ತೀರಿ.',
     directoryTagline: 'ಗುಣಮಟ್ಟದ ಕೆಲಸ. ಎಲ್ಲರಿಗೂ.', footerCall: 'ಕರೆ ಮಾಡಿ', footerBook: 'ಬುಕ್ ಮಾಡಿ', footerDone: 'ಕೆಲಸ ಪೂರ್ಣ',

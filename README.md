@@ -58,7 +58,13 @@ To use your own payment QR, add an image to `src/qr-images/` named `fabrication`
 
 To add your own service photos, replace the images in `public/images/`, or add new files there and set each service's `image` in `src/services.js` to its path, for example `'/images/fabrication.jpg'`. Leave `image` empty to show the card without a photo. Landscape images work best; they are cropped to fit the card.
 
-The temporary photos are from Unsplash: [fabrication by Christopher Burns](https://unsplash.com/photos/person-holding-tool-during-daytime-8KfCR12oeUM), [electrical by Emmanuel Ikwuegbu](https://unsplash.com/photos/electrician-installing-wiring-with-yellow-hardhat-_2AlIm-F6pw), and [technology by Clint Bustrillos](https://unsplash.com/photos/man-repairing-android-smartphone-K7OUs6y_cm8).
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:c5cb658a9628d46a927a45bce42f758f41a174ae036bc727cccdaa2e31592400 -->
+
+Photo sources, creators, licenses and edits are listed in [photo credits](public/photo-credits.html).
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 <!-- /coderabbit-ai-generated:v1 -->
 
