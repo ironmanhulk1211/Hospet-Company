@@ -6,7 +6,13 @@
 
 # Hospet Company
 
-Customers call the selected service team before booking. After agreeing to proceed, they can open the service’s UPI payment details, then prepare a booking request with their contact details, address, issue and transaction reference. The site prepares a text message for the customer to copy and send to the selected service’s configured phone number. Payment verification and booking confirmation happen manually outside the website.
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:79d136c154c3b3c03041bced7eed0ef97de8f6009767cff7e379df3194b22a6d -->
+
+Customers call the selected service team before booking. After agreeing to proceed, they enter their name to open the service’s UPI payment options. The booking charge is non-refundable. Payment verification and booking confirmation happen manually outside the website.
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 <!-- /coderabbit-ai-generated:v1 -->
 
@@ -30,7 +36,13 @@ In `src/services.js`, set the verified `phone`, numeric `bookingFee` in rupees, 
 
 <!-- coderabbit-ai-generated-section:v1:35bfa06a112d833dd95d1365073a516a84cfaa871d4b7fe722ae76665ec2acdb -->
 
-Set the verified shop phone and working hours in the `electricalShop` entry in `src/services.js`. The shop’s Call button requires a phone number; its Book button requires both that phone number and the shop’s own verified fee and UPI account details. Confirm that each booking phone can receive customers' text messages.
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:6fc045bb1938ce515ee498a792de80c0a3f073c5eb89c1e02658162d0dce69c1 -->
+
+Set the verified shop phone and working hours in the `electricalShop` entry in `src/services.js`. The shop’s Call button requires a phone number. The shop does not offer online booking.
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 <!-- /coderabbit-ai-generated:v1 -->
 

@@ -94,10 +94,8 @@
                   <div class="service-actions">
                     <a class="service-call" hidden aria-labelledby="call-shop service-shop"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-shop" data-i18n="callAction">Call</span></a>
                     <button class="service-call-unavailable" type="button" disabled aria-labelledby="call-off-shop service-shop" aria-describedby="phone-off-shop"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-off-shop" data-i18n="callAction">Call</span></button>
-                    <button class="service-book" type="button" aria-labelledby="book-shop service-shop" disabled aria-describedby="booking-unavailable-shop"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg><span id="book-shop" data-i18n="bookAction">Book</span></button>
                   </div>
                   <p id="phone-off-shop" class="phone-unavailable service-status" data-i18n="phoneUnavailable">Phone number coming soon</p>
-                  <p id="booking-unavailable-shop" class="service-status" data-i18n="shopBookingUnavailable">Online booking unavailable</p>
                 </div>
                 <img class="listing-image" data-service-photo alt="" hidden />
               </div>
@@ -145,73 +143,37 @@
           <button id="close-booking" class="close-button" type="button" aria-label="Close booking" data-i18n-aria="closeBooking">×</button>
         </div>
         <h2 id="booking-title" data-i18n="bookingTitle">Let's get you booked.</h2>
-        <p class="dialog-intro"><span data-i18n="bookingIntro">Agreed to go ahead with</span> <strong id="booking-service"></strong><span data-i18n="bookingIntroEnd">? Enter your name to pay the booking charge.</span></p>
-        <form id="booking-form" class="booking-form" method="post">
+        <p id="booking-service" class="booking-service"></p>
+        <p class="call-first" data-i18n="callBeforeBooking">Call before you book a service.</p>
+        <form id="booking-form" class="booking-form">
           <label for="customer-name" data-i18n="yourName">Your name</label>
-          <input id="customer-name" name="customerName" type="text" autocomplete="name" enterkeyhint="done" maxlength="80" required placeholder="Enter your name" data-i18n-placeholder="namePlaceholder" />
-          <p id="name-hint" class="input-hint" data-i18n="nameHint">Payment links include your name and service in the note.</p>
-          <p id="custom-name-hint" class="input-hint" hidden data-i18n="customNameHint">Your name and service will be included when you pay using the UPI button.</p>
-
-          <div class="payment-box">
-            <div class="payment-row"><span data-i18n="bookingCharge">Booking charge</span><strong id="booking-fee"></strong></div>
-            <div id="payment-unavailable" class="payment-message" hidden></div>
-            <div id="payment-prompt" class="payment-message" hidden data-i18n="paymentPrompt">Enter your name above to see payment options.</div>
-            <div id="payment-options" hidden>
-              <div class="qr-wrap">
-                <img id="payment-qr" width="180" height="180" alt="Scan this QR code to pay the booking charge" data-i18n-alt="qrAlt" />
-                <p data-i18n="scanQr">Scan with your UPI app</p>
-                <p id="custom-qr-hint" class="custom-qr-hint" hidden data-i18n="customQrHint">The QR image may not include your name or booking charge. Check the recipient and amount in your UPI app.</p>
-                <span data-i18n="payOnPhone">or pay directly on your phone</span>
-              </div>
-              <div class="upi-row">
-                <div><span data-i18n="upiId">UPI ID</span><strong id="upi-id"></strong></div>
-                <button id="copy-upi" class="copy-button" type="button" data-i18n="copy">Copy</button>
-              </div>
-              <p id="copy-status" class="copy-status" role="status"></p>
-              <a id="pay-button" class="button button-dark pay-button"><span data-i18n="payUpi">Pay with UPI</span><span aria-hidden="true">↗</span></a>
-              <div id="ios-pay-options" hidden>
-                <details id="ios-choices" class="upi-choices">
-                  <summary class="button button-dark pay-button"><span data-i18n="chooseUpiApp">Choose UPI app</span><span aria-hidden="true">⌄</span></summary>
-                  <a id="pay-phonepe" class="button upi-choice"><span data-i18n="payPhonePe">Pay with PhonePe</span><span aria-hidden="true">↗</span></a>
-                  <a id="pay-googlepay" class="button upi-choice"><span data-i18n="payGooglePay">Pay with Google Pay</span><span aria-hidden="true">↗</span></a>
-                  <details id="other-upi-choice" class="other-upi-choice">
-                    <summary class="button upi-choice"><span data-i18n="otherUpiApp">Another UPI app</span><span aria-hidden="true">⌄</span></summary>
-                    <p class="ios-pay-hint" data-i18n="otherUpiHelp">Copy the UPI ID above, then open your UPI app and enter the booking charge. Add your name and service to the payment note if possible.</p>
-                  </details>
-                  <p class="ios-pay-hint" data-i18n="iosPayHint">If your app doesn't open, choose another UPI app.</p>
-                </details>
-              </div>
+          <input id="customer-name" name="customerName" type="text" autocomplete="name" enterkeyhint="done" maxlength="80" placeholder="Enter your name" data-i18n-placeholder="namePlaceholder" />
+          <div class="payment-row"><span data-i18n="bookingCharge">Booking charge</span><strong id="booking-fee"></strong></div>
+          <p class="booking-terms" data-i18n="bookingTerms">By entering your name and paying, you agree that the booking charge is non-refundable.</p>
+          <div id="payment-unavailable" class="payment-message" role="status" hidden></div>
+          <div id="payment-options" hidden>
+            <a id="pay-button" class="button button-dark pay-button"><span data-i18n="payUpi">Pay with UPI</span><span aria-hidden="true">↗</span></a>
+            <div id="ios-pay-options" hidden>
+              <details id="ios-choices" class="upi-choices">
+                <summary class="button button-dark pay-button"><span data-i18n="payUpi">Pay with UPI</span><span aria-hidden="true">⌄</span></summary>
+                <div class="upi-menu">
+                  <a id="pay-phonepe" class="button upi-choice" data-i18n="payPhonePe">Pay with PhonePe</a>
+                  <a id="pay-googlepay" class="button upi-choice" data-i18n="payGooglePay">Pay with Google Pay</a>
+                  <p class="ios-pay-hint" data-i18n="otherUpiHelp">Copy the UPI ID below to pay with another app.</p>
+                </div>
+              </details>
             </div>
+            <div class="qr-wrap">
+              <img id="payment-qr" width="150" height="150" alt="Scan this QR code to pay the booking charge" data-i18n-alt="qrAlt" />
+              <p data-i18n="scanQr">Scan with your UPI app</p>
+              <p id="custom-qr-hint" class="custom-qr-hint" hidden data-i18n="customQrHint">Check the recipient and amount in your UPI app.</p>
+            </div>
+            <div class="upi-row">
+              <div><span data-i18n="upiId">UPI ID</span><strong id="upi-id"></strong></div>
+              <button id="copy-upi" class="copy-button" type="button" data-i18n="copy">Copy</button>
+            </div>
+            <p id="copy-status" class="copy-status" role="status"></p>
           </div>
-
-          <section id="booking-fields" class="booking-fields" aria-labelledby="booking-fields-title" hidden>
-            <h3 id="booking-fields-title" data-i18n="bookingDetailsTitle">After paying, share your booking details</h3>
-            <p data-i18n="verificationHelp">We verify your payment and confirm the booking before arranging any visit.</p>
-            <fieldset id="booking-inputs" disabled>
-              <label for="customer-phone" data-i18n="yourPhone">Phone number</label>
-              <input id="customer-phone" name="customerPhone" type="tel" autocomplete="tel" maxlength="24" required />
-              <label for="customer-address" data-i18n="yourAddress">Full address</label>
-              <textarea id="customer-address" name="address" autocomplete="street-address" rows="2" maxlength="240" required></textarea>
-              <label for="customer-issue" data-i18n="describeIssue">Briefly describe the issue</label>
-              <textarea id="customer-issue" name="issue" rows="2" maxlength="240" required></textarea>
-              <label for="transaction-reference" data-i18n="transactionReference">UPI transaction reference</label>
-              <input id="transaction-reference" name="transactionReference" type="text" autocomplete="off" autocapitalize="off" maxlength="40" required aria-describedby="reference-hint" />
-              <p id="reference-hint" class="input-hint" data-i18n="referenceHint">Enter the transaction ID from your payment receipt.</p>
-              <button class="button button-dark" type="submit" data-i18n="prepareBooking">Prepare booking request</button>
-            </fieldset>
-          </section>
-
-          <section id="booking-draft" class="booking-draft" aria-labelledby="verification-status" hidden>
-            <h3 id="verification-status" tabindex="-1" data-i18n="paymentUnverified">Payment not yet verified</h3>
-            <p data-i18n="sendBookingHelp">Copy the request and paste it into a text message to the selected service. Your booking is confirmed only after the team checks your payment.</p>
-            <label for="booking-message" data-i18n="bookingMessage">Booking request</label>
-            <textarea id="booking-message" rows="5" readonly></textarea>
-            <div class="draft-actions">
-              <button id="copy-booking" class="button button-outline" type="button" data-i18n="copyBooking">Copy request</button>
-              <a id="send-booking" class="button button-dark" data-i18n="openMessages">Open Messages</a>
-            </div>
-            <p id="booking-copy-status" class="copy-status" role="status"></p>
-          </section>
         </form>
       </div>
     </dialog>
