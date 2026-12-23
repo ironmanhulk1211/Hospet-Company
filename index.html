@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F7F7F2" />
+    <meta name="description" content="Hospet Company offers fabrication, welding, electrical work and tech support for homes and businesses." />
+    <title>Hospet Company | Local services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=optional" rel="stylesheet" />
+  </head>
+  <body>
+    <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-call" viewBox="0 0 24 24"><path d="M7 3h3l1.5 4-2 2.2a15 15 0 0 0 5.3 5.3l2.2-2L21 14v3a3 3 0 0 1-3.4 3 17 17 0 0 1-13.6-13.6A3 3 0 0 1 7 3Z"/></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="3"/><path d="M8 3v6m8-6v6M4 11h16"/></symbol>
+      <symbol id="icon-weld" viewBox="0 0 24 24"><path d="m3 18 7-7 3 3-7 7H3v-3Zm10-10 1-4m2 6 4-3m-3 7 4 1M10 6 8 3"/></symbol>
+      <symbol id="icon-power" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-7l1-8Z"/></symbol>
+      <symbol id="icon-shop" viewBox="0 0 24 24"><path d="M4 11v9h16v-9M3 10l2-5h14l2 5c0 2-3 3-4.5 1-1 2-3.5 2-4.5 0-1 2-3.5 2-4.5 0C6 13 3 12 3 10Zm7 10v-5h4v5"/></symbol>
+      <symbol id="icon-tech" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="12" rx="2"/><path d="m5 16-3 4h20l-3-4"/></symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    </svg>
+
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Hospet Company home" data-i18n-aria="brandHome">
+          <span class="brand-mark" aria-hidden="true">H<span>.</span></span>
+          <span>Hospet Company</span>
+        </a>
+        <div class="language-picker" role="group" aria-label="Choose language" data-i18n-aria="chooseLanguage">
+          <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true"><span class="language-name">English</span><span class="language-abbr">EN</span></button>
+          <button type="button" data-language="hi" lang="hi" aria-pressed="false">हिंदी</button>
+          <button type="button" data-language="kn" lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+      </header>
+
+      <main id="top">
+        <h1 id="services-title" data-i18n="servicesTitle">What do you need help with?</h1>
+        <p class="hero-tagline" data-i18n="directoryTagline">Quality work. For everyone.</p>
+        <section class="services-section" id="services" aria-labelledby="services-title">
+          <div class="service-directory">
+            <article class="service-card" data-service="fabrication" aria-labelledby="service-fabrication">
+              <div class="listing">
+                <div class="listing-content">
+                  <div class="service-heading">
+                    <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-weld"/></svg></span>
+                    <div>
+                      <h2 id="service-fabrication" data-i18n="fabrication">Fabrication &amp; Welding</h2>
+                      <p data-i18n="fabricationShort">Gates, grills, railings and metalwork.</p>
+                    </div>
+                  </div>
+                  <div class="service-actions">
+                    <a class="service-call" hidden aria-labelledby="call-fabrication service-fabrication"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-fabrication" data-i18n="callAction">Call</span></a>
+                    <button class="service-call-unavailable" type="button" disabled aria-labelledby="call-off-fabrication service-fabrication" aria-describedby="phone-off-fabrication"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-off-fabrication" data-i18n="callAction">Call</span></button>
+                    <button class="service-book" type="button" aria-labelledby="book-fabrication service-fabrication"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg><span id="book-fabrication" data-i18n="bookAction">Book</span></button>
+                  </div>
+                  <p id="phone-off-fabrication" class="phone-unavailable service-status" hidden data-i18n="phoneUnavailable">Phone number coming soon</p>
+                </div>
+                <img class="listing-image" data-service-photo alt="" hidden />
+              </div>
+            </article>
+            <article class="service-card" data-service="electrical" aria-labelledby="service-electrical">
+              <div class="listing">
+                <div class="listing-content">
+                  <div class="service-heading">
+                    <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-power"/></svg></span>
+                    <div>
+                      <h2 id="service-electrical" data-i18n="electrical">Electrical Services</h2>
+                      <p data-i18n="electricalShort">Wiring, installation and repairs.</p>
+                    </div>
+                  </div>
+                  <div class="service-actions">
+                    <a class="service-call" hidden aria-labelledby="call-electrical service-electrical"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-electrical" data-i18n="callAction">Call</span></a>
+                    <button class="service-call-unavailable" type="button" disabled aria-labelledby="call-off-electrical service-electrical" aria-describedby="phone-off-electrical"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-off-electrical" data-i18n="callAction">Call</span></button>
+                    <button class="service-book" type="button" aria-labelledby="book-electrical service-electrical"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg><span id="book-electrical" data-i18n="bookAction">Book</span></button>
+                  </div>
+                  <p id="phone-off-electrical" class="phone-unavailable service-status" hidden data-i18n="phoneUnavailable">Phone number coming soon</p>
+                </div>
+                <img class="listing-image" data-service-photo alt="" hidden />
+              </div>
+            </article>
+            <article class="service-card shop-card" data-service="shop" aria-labelledby="service-shop">
+              <div class="listing">
+                <div class="listing-content">
+                  <div class="service-heading">
+                    <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-shop"/></svg></span>
+                    <div>
+                      <h2 id="service-shop">M.H. Electricals</h2>
+                      <p data-i18n="shopShort">Electrical shop · Hosapete</p>
+                      <address class="shop-address" data-i18n="shopAddress">Opp. Old KEB, Beside Vegetable Market, Hosapete – 583201.</address>
+                      <p class="shop-hours" data-shop-hours hidden></p>
+                    </div>
+                  </div>
+                  <div class="service-actions">
+                    <a class="service-call" hidden aria-labelledby="call-shop service-shop"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-shop" data-i18n="callAction">Call</span></a>
+                    <button class="service-call-unavailable" type="button" disabled aria-labelledby="call-off-shop service-shop" aria-describedby="phone-off-shop"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-off-shop" data-i18n="callAction">Call</span></button>
+                    <button class="service-book" type="button" aria-labelledby="book-shop service-shop" disabled aria-describedby="booking-unavailable-shop"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg><span id="book-shop" data-i18n="bookAction">Book</span></button>
+                  </div>
+                  <p id="phone-off-shop" class="phone-unavailable service-status" data-i18n="phoneUnavailable">Phone number coming soon</p>
+                  <p id="booking-unavailable-shop" class="service-status" data-i18n="shopBookingUnavailable">Online booking unavailable</p>
+                </div>
+                <img class="listing-image" data-service-photo alt="" hidden />
+              </div>
+            </article>
+            <article class="service-card" data-service="technology" aria-labelledby="service-technology">
+              <div class="listing">
+                <div class="listing-content">
+                  <div class="service-heading">
+                    <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#icon-tech"/></svg></span>
+                    <div>
+                      <h2 id="service-technology" data-i18n="technology">Tech &amp; Online Solutions</h2>
+                      <p data-i18n="technologyShort">Computer repair, software and online support.</p>
+                    </div>
+                  </div>
+                  <div class="service-actions">
+                    <a class="service-call" hidden aria-labelledby="call-technology service-technology"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-technology" data-i18n="callAction">Call</span></a>
+                    <button class="service-call-unavailable" type="button" disabled aria-labelledby="call-off-technology service-technology" aria-describedby="phone-off-technology"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span id="call-off-technology" data-i18n="callAction">Call</span></button>
+                    <button class="service-book" type="button" aria-labelledby="book-technology service-technology"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg><span id="book-technology" data-i18n="bookAction">Book</span></button>
+                  </div>
+                  <p id="phone-off-technology" class="phone-unavailable service-status" hidden data-i18n="phoneUnavailable">Phone number coming soon</p>
+                </div>
+                <img class="listing-image" data-service-photo alt="" hidden />
+              </div>
+            </article>
+
+          </div>
+        </section>
+      </main>
+
+      <footer class="steps-footer" aria-labelledby="steps-title">
+        <h2 id="steps-title" data-i18n="howTitle">Three easy steps.</h2>
+        <ol class="steps-list">
+          <li><span aria-hidden="true">01</span><strong data-i18n="footerCall">Call</strong></li>
+          <li><span aria-hidden="true">02</span><strong data-i18n="footerBook">Book</strong></li>
+          <li><span aria-hidden="true">03</span><strong data-i18n="footerDone">Get it done</strong></li>
+        </ol>
+        <p data-i18n="bookingRule">Visits and work begin after your booking is confirmed.</p>
+      </footer>
+    </div>
+
+    <dialog id="booking-dialog" aria-labelledby="booking-title">
+      <div class="dialog-inner">
+        <div class="dialog-top">
+          <span class="panel-kicker" data-i18n="bookingKicker">BOOK AFTER YOUR CALL</span>
+          <button id="close-booking" class="close-button" type="button" aria-label="Close booking" data-i18n-aria="closeBooking">×</button>
+        </div>
+        <h2 id="booking-title" data-i18n="bookingTitle">Let's get you booked.</h2>
+        <p class="dialog-intro"><span data-i18n="bookingIntro">Agreed to go ahead with</span> <strong id="booking-service"></strong><span data-i18n="bookingIntroEnd">? Enter your name to pay the booking charge.</span></p>
+        <form id="booking-form" class="booking-form" method="post">
+          <label for="customer-name" data-i18n="yourName">Your name</label>
+          <input id="customer-name" name="customerName" type="text" autocomplete="name" enterkeyhint="done" maxlength="80" required placeholder="Enter your name" data-i18n-placeholder="namePlaceholder" />
+          <p id="name-hint" class="input-hint" data-i18n="nameHint">Payment links include your name and service in the note.</p>
+          <p id="custom-name-hint" class="input-hint" hidden data-i18n="customNameHint">Your name and service will be included when you pay using the UPI button.</p>
+
+          <div class="payment-box">
+            <div class="payment-row"><span data-i18n="bookingCharge">Booking charge</span><strong id="booking-fee"></strong></div>
+            <div id="payment-unavailable" class="payment-message" hidden></div>
+            <div id="payment-prompt" class="payment-message" hidden data-i18n="paymentPrompt">Enter your name above to see payment options.</div>
+            <div id="payment-options" hidden>
+              <div class="qr-wrap">
+                <img id="payment-qr" width="180" height="180" alt="Scan this QR code to pay the booking charge" data-i18n-alt="qrAlt" />
+                <p data-i18n="scanQr">Scan with your UPI app</p>
+                <p id="custom-qr-hint" class="custom-qr-hint" hidden data-i18n="customQrHint">The QR image may not include your name or booking charge. Check the recipient and amount in your UPI app.</p>
+                <span data-i18n="payOnPhone">or pay directly on your phone</span>
+              </div>
+              <div class="upi-row">
+                <div><span data-i18n="upiId">UPI ID</span><strong id="upi-id"></strong></div>
+                <button id="copy-upi" class="copy-button" type="button" data-i18n="copy">Copy</button>
+              </div>
+              <p id="copy-status" class="copy-status" role="status"></p>
+              <a id="pay-button" class="button button-dark pay-button"><span data-i18n="payUpi">Pay with UPI</span><span aria-hidden="true">↗</span></a>
+              <div id="ios-pay-options" hidden>
+                <details id="ios-choices" class="upi-choices">
+                  <summary class="button button-dark pay-button"><span data-i18n="chooseUpiApp">Choose UPI app</span><span aria-hidden="true">⌄</span></summary>
+                  <a id="pay-phonepe" class="button upi-choice"><span data-i18n="payPhonePe">Pay with PhonePe</span><span aria-hidden="true">↗</span></a>
+                  <a id="pay-googlepay" class="button upi-choice"><span data-i18n="payGooglePay">Pay with Google Pay</span><span aria-hidden="true">↗</span></a>
+                  <details id="other-upi-choice" class="other-upi-choice">
+                    <summary class="button upi-choice"><span data-i18n="otherUpiApp">Another UPI app</span><span aria-hidden="true">⌄</span></summary>
+                    <p class="ios-pay-hint" data-i18n="otherUpiHelp">Copy the UPI ID above, then open your UPI app and enter the booking charge. Add your name and service to the payment note if possible.</p>
+                  </details>
+                  <p class="ios-pay-hint" data-i18n="iosPayHint">If your app doesn't open, choose another UPI app.</p>
+                </details>
+              </div>
+            </div>
+          </div>
+
+          <section id="booking-fields" class="booking-fields" aria-labelledby="booking-fields-title" hidden>
+            <h3 id="booking-fields-title" data-i18n="bookingDetailsTitle">After paying, share your booking details</h3>
+            <p data-i18n="verificationHelp">We verify your payment and confirm the booking before arranging any visit.</p>
+            <fieldset id="booking-inputs" disabled>
+              <label for="customer-phone" data-i18n="yourPhone">Phone number</label>
+              <input id="customer-phone" name="customerPhone" type="tel" autocomplete="tel" maxlength="24" required />
+              <label for="customer-address" data-i18n="yourAddress">Full address</label>
+              <textarea id="customer-address" name="address" autocomplete="street-address" rows="2" maxlength="240" required></textarea>
+              <label for="customer-issue" data-i18n="describeIssue">Briefly describe the issue</label>
+              <textarea id="customer-issue" name="issue" rows="2" maxlength="240" required></textarea>
+              <label for="transaction-reference" data-i18n="transactionReference">UPI transaction reference</label>
+              <input id="transaction-reference" name="transactionReference" type="text" autocomplete="off" autocapitalize="off" maxlength="40" required aria-describedby="reference-hint" />
+              <p id="reference-hint" class="input-hint" data-i18n="referenceHint">Enter the transaction ID from your payment receipt.</p>
+              <button class="button button-dark" type="submit" data-i18n="prepareBooking">Prepare booking request</button>
+            </fieldset>
+          </section>
+
+          <section id="booking-draft" class="booking-draft" aria-labelledby="verification-status" hidden>
+            <h3 id="verification-status" tabindex="-1" data-i18n="paymentUnverified">Payment not yet verified</h3>
+            <p data-i18n="sendBookingHelp">Copy the request and paste it into a text message to the selected service. Your booking is confirmed only after the team checks your payment.</p>
+            <label for="booking-message" data-i18n="bookingMessage">Booking request</label>
+            <textarea id="booking-message" rows="5" readonly></textarea>
+            <div class="draft-actions">
+              <button id="copy-booking" class="button button-outline" type="button" data-i18n="copyBooking">Copy request</button>
+              <a id="send-booking" class="button button-dark" data-i18n="openMessages">Open Messages</a>
+            </div>
+            <p id="booking-copy-status" class="copy-status" role="status"></p>
+          </section>
+        </form>
+      </div>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
