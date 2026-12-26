@@ -16,10 +16,10 @@ export const services = [
     name: 'Electrical Services',
     description: 'Electrical wiring, fittings, repairs and installations for homes, shops, offices and industrial spaces.',
     image: '/images/electrical.jpg',
-    phone: '',
+    phone: ' +91 9880134676',
     bookingFee: 149,
-    upiId: '',
-    upiName: 'Imran K',
+    upiId: 'imtiyaz.intu.k@ybl',
+    upiName: 'Imtiyaz K',
   },
   {
     id: 'technology',
