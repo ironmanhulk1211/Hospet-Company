@@ -827,21 +827,20 @@ html:is(:lang(hi), :lang(kn)) :is(h1, h2, .panel-kicker) {
   }
 }
 
-/* Give the directory room to breathe on taller phones while retaining its compact layout on short screens. */
+/* Keep service cards content-sized on taller phones; don't push buttons to the bottom. */
 @media (max-width: 700px) and (min-height: 701px) {
   .service-directory {
-    min-height: calc(87svh - 195px);
+    min-height: 0;
   }
 
   .listing-content {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
+    display: block;
+    height: auto;
   }
 
   .service-actions {
-    margin-top: auto;
-    padding-top: 7px;
+    margin-top: 7px;
+    padding-top: 0;
   }
 }
 
